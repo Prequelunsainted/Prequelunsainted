@@ -11,8 +11,7 @@ Graduando em Ciência da Computação · Porto Velho, RO 🇧🇷
 [![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Prequelunsainted?tab=repositories&language=python)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/Prequelunsainted?tab=repositories&language=javascript)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/Prequelunsainted?tab=repositories&language=typescript)
-[![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/Prequelunsainted/afya-admin)
-[![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)](https://github.com/Prequelunsainted/afya-admin)
+[![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
 [![ArcGIS](https://img.shields.io/badge/ArcGIS-Esri-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white)](https://www.esri.com/en-us/arcgis/geospatial-platform/overview)
 
 [![E-mail](https://img.shields.io/badge/E--mail-lucas2907.office%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=lucas2907.office@gmail.com&su=Contato%20pelo%20GitHub)
@@ -32,7 +31,7 @@ Tenho experiência prática no setor público como estagiário da **SEDEC (Coord
 - Construindo aplicações web, desktop e PWAs com foco em qualidade e usabilidade
 - Criando dashboards, mapas interativos e formulários inteligentes com ArcGIS
 - Explorando IA generativa e agentes para automatizar rotinas
-- Estudando TypeScript, .NET/Blazor, DevOps (Docker e CI/CD) e nuvem
+- Estudando TypeScript, DevOps (Docker e CI/CD) e nuvem
 
 ---
 
@@ -103,21 +102,6 @@ Gerador de **senhas e frases-senha** com criptografia segura (`secrets`), interf
 
 ---
 
-### 📊 [Afya Admin — Dashboard com Blazor](https://github.com/Prequelunsainted/afya-admin)
-[![.NET](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
-[![Blazor](https://img.shields.io/badge/Blazor_WebAssembly-512BD4?style=flat-square&logo=blazor&logoColor=white)](https://github.com/Prequelunsainted/afya-admin)
-[![MudBlazor](https://img.shields.io/badge/MudBlazor-594AE2?style=flat-square)](https://mudblazor.com/)
-[![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://github.com/Prequelunsainted/afya-admin)
-
-Painel administrativo com **Blazor WebAssembly e MudBlazor**: KPIs com sparklines, gráficos de receita e de distribuição de clientes, lista de projetos e feed de atividades.
-
-- Arquitetura baseada em componentes reutilizáveis (`RenderFragment`, `EventCallback`, data binding)
-- Layout responsivo com `MudGrid` e temas claro/escuro
-
-🔗 [Repositório](https://github.com/Prequelunsainted/afya-admin)
-
----
-
 ## 🗂️ Outros projetos
 
 | Projeto | Descrição | Tecnologias |
@@ -138,8 +122,7 @@ Painel administrativo com **Blazor WebAssembly e MudBlazor**: KPIs com sparkline
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://github.com/Prequelunsainted?tab=repositories&language=javascript)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/Prequelunsainted?tab=repositories&language=typescript)
 [![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)](https://github.com/Prequelunsainted?tab=repositories&language=python)
-[![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://github.com/Prequelunsainted/afya-admin)
-[![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white)](https://github.com/Prequelunsainted/afya-admin)
+[![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
 
 **Dados, bancos e nuvem** &nbsp;
 [![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/Prequelunsainted/lotuzz/blob/main/supabase/banco-lotuzz.sql)
