@@ -10,7 +10,7 @@ Graduando em Ciência da Computação · Porto Velho, RO 🇧🇷
 
 [![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Prequelunsainted?tab=repositories&language=python)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/Prequelunsainted?tab=repositories&language=javascript)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/Prequelunsainted?tab=repositories&language=typescript)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
 [![ArcGIS](https://img.shields.io/badge/ArcGIS-Esri-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white)](https://www.esri.com/en-us/arcgis/geospatial-platform/overview)
 
@@ -107,10 +107,6 @@ Gerador de **senhas e frases-senha** com criptografia segura (`secrets`), interf
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [landing-page](https://prequelunsainted.github.io/landing-page/) | Meu portfólio no ar: apresentação, habilidades, projetos e contato | HTML · CSS · JavaScript |
-| [pweb-ts-estruturas](https://prequelunsainted.github.io/pweb-ts-estruturas/) | 5 exercícios de estruturas e funções em TypeScript, com página no ar | TypeScript |
-| [GEOsite-teste-3.0](https://github.com/Prequelunsainted/GEOsite-teste-3.0) | Protótipo do site institucional da GEODE, com páginas de acessibilidade e participação | HTML · CSS |
-| [atividade-tipos-typescript](https://github.com/Prequelunsainted/atividade-tipos-typescript) | 10 exercícios de tipagem em TypeScript (`strict: true`): tuplas, enums, uniões discriminadas, `unknown`/`never` | TypeScript |
-| [atv_JavaScript_faculdade](https://github.com/Prequelunsainted/atv_JavaScript_faculdade) | 10 atividades de manipulação do DOM: seleção, atributos, eventos, formulários, mouse e teclado | HTML · JavaScript |
 
 ---
 
@@ -120,7 +116,7 @@ Gerador de **senhas e frases-senha** com criptografia segura (`secrets`), interf
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://github.com/Prequelunsainted?tab=repositories&language=html)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://github.com/Prequelunsainted?tab=repositories&language=css)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://github.com/Prequelunsainted?tab=repositories&language=javascript)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/Prequelunsainted?tab=repositories&language=typescript)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)](https://github.com/Prequelunsainted?tab=repositories&language=python)
 [![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
 

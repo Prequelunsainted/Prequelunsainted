@@ -10,7 +10,7 @@ Computer Science student (BSc, expected 2028) · Porto Velho, Brazil 🇧🇷 ·
 
 [![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Prequelunsainted?tab=repositories&language=python)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/Prequelunsainted?tab=repositories&language=javascript)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/Prequelunsainted?tab=repositories&language=typescript)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
 [![ArcGIS](https://img.shields.io/badge/ArcGIS-Esri-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white)](https://www.esri.com/en-us/arcgis/geospatial-platform/overview)
 
@@ -107,10 +107,6 @@ A **password and passphrase generator** using cryptographically secure randomnes
 | Project | Description | Tech |
 |---|---|---|
 | [landing-page](https://prequelunsainted.github.io/landing-page/) | My live portfolio: about me, skills, projects and contact (in Portuguese) | HTML · CSS · JavaScript |
-| [pweb-ts-estruturas](https://prequelunsainted.github.io/pweb-ts-estruturas/) | 5 exercises on TypeScript structures and functions, with a live page | TypeScript |
-| [GEOsite-teste-3.0](https://github.com/Prequelunsainted/GEOsite-teste-3.0) | Prototype of GEODE's institutional website, with accessibility and public-participation pages | HTML · CSS |
-| [atividade-tipos-typescript](https://github.com/Prequelunsainted/atividade-tipos-typescript) | 10 TypeScript typing exercises (`strict: true`): tuples, enums, discriminated unions, `unknown`/`never` | TypeScript |
-| [atv_JavaScript_faculdade](https://github.com/Prequelunsainted/atv_JavaScript_faculdade) | 10 DOM-manipulation exercises: selection, attributes, events, forms, mouse and keyboard | HTML · JavaScript |
 
 ---
 
@@ -120,7 +116,7 @@ A **password and passphrase generator** using cryptographically secure randomnes
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://github.com/Prequelunsainted?tab=repositories&language=html)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://github.com/Prequelunsainted?tab=repositories&language=css)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://github.com/Prequelunsainted?tab=repositories&language=javascript)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/Prequelunsainted?tab=repositories&language=typescript)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)](https://github.com/Prequelunsainted?tab=repositories&language=python)
 [![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
 
