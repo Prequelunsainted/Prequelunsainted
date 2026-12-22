@@ -53,6 +53,35 @@ An **online ordering system for small restaurants**: customers build their meal 
 
 ---
 
+### 🎸 [Rock T-shirt store with a 3D rack](https://github.com/Prequelunsainted/arara-3d-loja-rock/blob/main/README.en.md)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://github.com/Prequelunsainted?tab=repositories&language=javascript)
+[![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)](https://threejs.org/)
+[![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=gsap&logoColor=black)](https://gsap.com/)
+
+Website prototype for **Máquina do Mal**, a band T-shirt store in Porto Velho.
+
+- 24 shirts on a 3D rack drawn entirely in code: hover or tap to take one off its hanger
+- Cart with sizes, payment and delivery, which writes the order and opens WhatsApp or Instagram Direct
+- No database: nothing the visitor types is sent to a server
+
+🔗 [Repository](https://github.com/Prequelunsainted/arara-3d-loja-rock/blob/main/README.en.md) · [Open the demo](https://prequelunsainted.github.io/arara-3d-loja-rock/demo/)
+
+---
+
+### 💈 [Barbershop site with a 3D razor](https://github.com/Prequelunsainted/barbearia-navalha-3d/blob/main/README.en.md)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://github.com/Prequelunsainted?tab=repositories&language=javascript)
+[![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)](https://threejs.org/)
+[![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=gsap&logoColor=black)](https://gsap.com/)
+
+Showcase site for **L&A Carvalho Studio**, a barbershop in Porto Velho.
+
+- A 3D razor opens as you scroll and slices through the words "PREÇO ALTO" (high price)
+- Prices, photos, reviews and a booking button for each service
+
+🔗 [Repository](https://github.com/Prequelunsainted/barbearia-navalha-3d/blob/main/README.en.md) · [Live site](https://lacarvalhostudio.netlify.app)
+
+---
+
 ### 🗺️ [IDE Rondônia — Interactive 3D map](https://github.com/Prequelunsainted/ide-rondonia)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://github.com/Prequelunsainted?tab=repositories&language=javascript)
 [![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)](https://threejs.org/)
